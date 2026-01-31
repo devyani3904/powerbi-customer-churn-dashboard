@@ -90,5 +90,3 @@ Data Analytics & Power BI Enthusiast
 Give the repository a * and feel free to connect!
 
 
-
-Example:
